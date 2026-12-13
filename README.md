@@ -1,60 +1,43 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/anshs527/anshs527/main/assets/signal-path-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/anshs527/anshs527/main/assets/signal-path-light.svg">
-  <img alt="Ansh Shah | Systems, performance, applied ML" src="https://raw.githubusercontent.com/anshs527/anshs527/main/assets/signal-path-light.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/anshs527/anshs527/main/assets/field-notes-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/anshs527/anshs527/main/assets/field-notes-light.svg">
+  <img alt="Ansh Shah, Math and Computer Science at UIUC, with a bear in a little woodland scene" src="https://raw.githubusercontent.com/anshs527/anshs527/main/assets/field-notes-light.svg" width="100%">
 </picture>
 
-I'm a Mathematics & Computer Science student at UIUC. I like building software where performance and reliability can be measured, from low-latency systems to machine learning inference.
+I'm a Math & CS student at UIUC. I like building software, learning how things work, and making things that are useful. This is where I keep a few projects I'm proud of.
 
-[LinkedIn](https://linkedin.com/in/anshs527) · [Email](mailto:anshks2@illinois.edu) · [Portfolio](https://github.com/anshs527/portfolio)
+[Website](https://anshs.me) · [LinkedIn](https://linkedin.com/in/anshs527) · [Email](mailto:anshks2@illinois.edu)
 
-## What I'm working on
+## Lately
 
-A C++20 electronic trading testbed using Aeron IPC and SBE. The local exchange path connects two trading clients through a gateway and matching engine. I'm now working toward cloud experiments and telemetry-driven configuration tuning.
+I've been working on a low-latency trading project in C++20 using Aeron and SBE. I'm also interested in applied ML, backend development, and the parts of software that make things reliable.
 
 ## Projects
 
-**[Autonomous Low-Latency Trading Infrastructure](https://github.com/anshs527/group-02-aeron)**
+**[group-02-aeron](https://github.com/anshs527/group-02-aeron)**  
+A C++20 electronic trading system with two trading clients, a gateway, matching engine, and market data over Aeron IPC. I've worked on order routing, market data publishing, and failure testing, including a backpressure test that verified 513 replies.
 
-Integrated two C++20 trading clients with a simulated exchange over Aeron IPC, routing orders through a gateway and matching engine. Added sequenced order-book updates and snapshots using SBE, plus native-driver failure tests that trigger publication backpressure and verify all 513 replies.
+`C++20` · `Aeron` · `SBE`
 
-`C++20` · `Aeron IPC` · `SBE` · `CMake`
+**[rf-modulation-classifier](https://github.com/anshs527/rf-modulation-classifier)**  
+A CNN that classifies 24 radio modulation types from raw IQ samples, with a C++ ONNX inference pipeline. It reaches about 92% accuracy above +10 dB SNR, with 775 μs mean inference latency.
 
-**[RF Modulation Classifier](https://github.com/anshs527/rf-modulation-classifier)**
+`PyTorch` · `C++` · `ONNX Runtime`
 
-Trained a 2.2M-parameter CNN to classify 24 radio modulation types, reaching 92% held-out accuracy above +10 dB SNR. Exported it to ONNX and built a C++ inference pipeline: 1,000 CPU predictions averaged 775 μs (1.7 ms p99), with every predicted class matching PyTorch.
+**[stripe-hackathon](https://github.com/anshs527/stripe-hackathon)**  
+A fundraising app built with Stripe Connect. It handles payment flows, webhook settlement, and refunds. Our team placed 2nd in the hackathon.
 
-`PyTorch` · `ONNX Runtime` · `C++`
+`Next.js` · `TypeScript` · `Stripe Connect`
 
-**[Stripe Fundraisers](https://github.com/anshs527/stripe-hackathon)**
+**[portfolio](https://github.com/anshs527/portfolio)**  
+My personal website, with a few more details about my projects and what I've been working on.
 
-Placed 2nd at the Stripe Hackathon with a Stripe Connect prototype for merchant-funded donations and customer round-ups. Implemented idempotent webhook settlement and full-refund transfer reversals, then tested cent-exact allocation across 896 input combinations and six settlement scenarios.
+`Next.js` · `React` · `TypeScript`
 
-`TypeScript` · `Next.js` · `Stripe Connect` · `Prisma`
+## Tools I use
 
-**[Portfolio](https://github.com/anshs527/portfolio)**
-
-My personal site, built with Next.js. It has project write-ups, a resume page, and light and dark themes.
-
-`Next.js` · `React` · `TypeScript` · `Tailwind CSS`
-
-## Tools
-
-<p>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" alt="C++" width="28" height="28">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" alt="Python" width="28" height="28">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" alt="Linux" width="28" height="28">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" alt="TypeScript" width="28" height="28">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" alt="React" width="28" height="28">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pytorch/pytorch-original.svg" alt="PyTorch" width="28" height="28">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" width="28" height="28">
-</p>
-
-- **Systems:** C++20, Linux, CMake, Aeron, SBE
-- **Backend:** Python, FastAPI, PostgreSQL
-- **Machine learning:** PyTorch, ONNX Runtime
-- **Web:** TypeScript, React, Next.js
+C++ · Python · TypeScript · Java · SQL · React · FastAPI · PostgreSQL · PyTorch · Linux
 
 ---
 
-[GitHub](https://github.com/anshs527) · [LinkedIn](https://linkedin.com/in/anshs527)
+Thanks for stopping by. Feel free to say hi.
