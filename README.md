@@ -36,12 +36,16 @@ My personal website, with a few more details about my projects and what I've bee
 
 ## A few project numbers
 
-| | |
-|:--|--:|
-| Radio classification accuracy above +10 dB SNR | **92%** |
-| Mean C++ inference latency | **775 μs** |
-| Aeron replies verified in integration tests | **513** |
-| Stripe Hackathon placement | **2nd** |
+| Project | Measurement | Result |
+|:--|:--|--:|
+| RF classifier | Accuracy above +10 dB SNR | **~92%** |
+| RF classifier | Mean / p50 / p99 inference latency | **775 / 725 / ~1,700 μs** |
+| RF classifier | Throughput | **~1,290 inferences/s** |
+| RF classifier | PyTorch / ONNX exact prediction parity | **1,000 / 1,000** |
+| Aeron exchange | Replies verified in integration test | **513** |
+| Stripe Fundraisers | Hackathon placement | **2nd** |
+
+RF measurements are from the documented CPU Release benchmark. Aeron currently reports correctness tests, not performance benchmarks.
 
 ## GitHub activity
 
