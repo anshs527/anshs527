@@ -14,23 +14,23 @@ I've been working on a low-latency trading project in C++20 using Aeron and SBE.
 
 ## Projects
 
-**[group-02-aeron](https://github.com/anshs527/group-02-aeron)**  
-A C++20 electronic trading system with two trading clients, a gateway, matching engine, and market data over Aeron IPC. I've worked on order routing, market data publishing, and failure testing, including a backpressure test that verified 513 replies.
+**[group-02-aeron](https://github.com/anshs527/group-02-aeron)** [![CI](https://github.com/anshs527/group-02-aeron/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/anshs527/group-02-aeron/actions/workflows/ci.yml)  
+A C++20 electronic trading system with two trading clients, a gateway, matching engine, and market data over Aeron IPC. I've worked on order routing, market data publishing, and failure testing. CI checks Debug, Release, and ASan builds plus unit and native-driver IPC integration tests. The project does not publish performance benchmarks yet.
 
 `C++20` · `Aeron` · `SBE`
 
-**[rf-modulation-classifier](https://github.com/anshs527/rf-modulation-classifier)**  
-A CNN that classifies 24 radio modulation types from raw IQ samples, with a C++ ONNX inference pipeline. It reaches about 92% accuracy above +10 dB SNR, with 775 μs mean inference latency.
+**[rf-modulation-classifier](https://github.com/anshs527/rf-modulation-classifier)** [![CI](https://github.com/anshs527/rf-modulation-classifier/actions/workflows/ci.yml/badge.svg?branch=master)](https://github.com/anshs527/rf-modulation-classifier/actions/workflows/ci.yml)  
+A CNN that classifies 24 radio modulation types from raw IQ samples, with a C++ ONNX inference pipeline. It reaches about 92% accuracy above +10 dB SNR, with 775 μs mean latency, 1.7 ms p99 latency, and roughly 1,290 inferences per second in the documented Release benchmark.
 
 `PyTorch` · `C++` · `ONNX Runtime`
 
-**[stripe-hackathon](https://github.com/anshs527/stripe-hackathon)**  
-A fundraising app built with Stripe Connect. It handles payment flows, webhook settlement, and refunds. Our team placed 2nd in the hackathon.
+**[stripe-hackathon](https://github.com/anshs527/stripe-hackathon)** [![CI](https://github.com/anshs527/stripe-hackathon/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/anshs527/stripe-hackathon/actions/workflows/ci.yml)  
+A fundraising app built with Stripe Connect. It handles payment flows, webhook settlement, and refunds. CI runs the test suite and production build without using live Stripe credentials. Our team placed 2nd in the hackathon.
 
 `Next.js` · `TypeScript` · `Stripe Connect`
 
-**[portfolio](https://github.com/anshs527/portfolio)**  
-My personal website, with a few more details about my projects and what I've been working on.
+**[portfolio](https://github.com/anshs527/portfolio)** [![CI](https://github.com/anshs527/portfolio/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/anshs527/portfolio/actions/workflows/ci.yml)  
+My personal website, with a few more details about my projects and what I've been working on. CI runs ESLint and a production build.
 
 `Next.js` · `React` · `TypeScript`
 
